@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="Andrés Mojarrango" content="width=device-width, initial-scale=1.0">
+  <meta title= "index - Mis paginas web">
+  <title>Mis paginas web</title>
+  <style>
+    body {
+      background-color: #f2f2f2;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333333;
+      margin-top: 40px;
+      font-size: 28px;
+    }
+
+    p.subtitulo {
+      text-align: center;
+      color: #666666;
+      font-size: 14px;
+      margin-bottom: 40px;
+    }
+
+    .contenedor {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 0 30px 60px;
+    }
+
+    .card {
+      background-color: white;
+      border: 1px solid #cccccc;
+      border-radius: 8px;
+      width: 250px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .card:hover {
+      background-color: #efefef;
+    }
+
+    .card img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 5px;
+      margin-bottom: 12px;
+    }
+
+    .card h2 {
+      font-size: 16px;
+      color: #222222;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: #777777;
+      margin-bottom: 16px;
+    }
+
+    .card a {
+      display: inline-block;
+      background-color: #4a90d9;
+      color: white;
+      text-decoration: none;
+      padding: 8px 18px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+
+    .card a:hover {
+      background-color: #357abd;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Mis paginas web</h1>
+  <p class="subtitulo">Estas son las paginas que hice para el taller # 4</p>
+
+  <div class="contenedor">
+
+    <div class="card">
+      <img src="resources/index/DessignAssets.png" alt="pagina 1"/>
+      <h2>Pagina 1 - Design Assets</h2>
+      <p>Una pagina de recursos de diseño con css grid.</p>
+      <a href="html/ejercicio1.html">Ver pagina</a>
+    </div>
+
+    <div class="card">
+      <img src="resources/index/ResponsiveCards.png" alt="pagina 2"/>
+      <h2>Pagina 2 - Cards con Flexbox</h2>
+      <p>Cards responsivas usando flexbox y archivo css separado.</p>
+      <a href="html/ejercicio2.html">Ver pagina</a>
+    </div>
+
+    <div class="card">
+      <img src="resources/index/SimpleTape.png" alt="pagina 3"/>
+      <h2>Pagina 3 - SimpleTape</h2>
+      <p>Pagina completa con header, galeria y blog.</p>
+      <a href="html/ejercicio3.html">Ver pagina</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
